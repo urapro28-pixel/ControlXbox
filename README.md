@@ -39,7 +39,6 @@ No installation needed: `.NET`, drivers, and all libraries are bundled inside on
    - Windows silently blocks elevated apps in the classic `HKCU\...\Run` key, so the app creates a **Task Scheduler** task named `GamepadDesktopControl` (`ONLOGON`, *Run with highest privileges*) that launches the background watcher. No UAC prompt at logon.
    - The watcher polls for a gamepad and launches the main app automatically when one connects; it does not create a duplicate if the app is already running.
 4. Language defaults to **`AUTO`** = your Windows display language (Russian → RU, anything else → EN). Click `RU` or `EN` to override; click `AUTO` to follow the system again.
-5. Closing with **X** stops both the main app **and** the background watcher (no leftover process in Task Manager). Auto-launch on gamepad connect resumes after the next Windows sign-in, or after you run the app once again with auto-start enabled.
 
 ---
 
